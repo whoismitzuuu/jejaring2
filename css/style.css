@@ -1,0 +1,110 @@
+/* JejaRing - style bersama. Hanya ketua yang mengubah file ini. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f6;
+  color: #1f2937;
+}
+a { color: #0e7c86; }
+
+/* Bilah atas */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #d8dee6;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f3a5f;
+  text-decoration: none;
+}
+.logo span { color: #0e7c86; }
+.topbar nav a {
+  margin-left: 16px;
+  color: #4b5563;
+  text-decoration: none;
+}
+
+/* Wadah dan kartu */
+.container {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+.card {
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.card h2 { margin-top: 0; }
+.hero h1 { margin: 0 0 4px; color: #1f3a5f; }
+
+/* Laman jaringan (index.html) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+.member { text-align: center; }
+.member h2 { font-size: 18px; margin: 10px 0 4px; }
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  background: #dbe4ee;
+}
+.headline { color: #4b5563; margin: 4px 0 12px; }
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid #0e7c86;
+  border-radius: 999px;
+  color: #0e7c86;
+  font-weight: bold;
+  text-decoration: none;
+}
+.btn:hover { background: #0e7c86; color: #ffffff; }
+
+/* Laman profil (profil/anggotaN.html) */
+.profile {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 16px;
+  align-items: start;
+}
+.profile-head { padding: 0 0 20px; overflow: hidden; }
+.profile-head > *:not(.cover) { margin-left: 20px; margin-right: 20px; }
+.cover {
+  height: 120px;
+  background: linear-gradient(120deg, #1f3a5f, #0e7c86);
+}
+.avatar.big {
+  display: block;
+  width: 130px;
+  height: 130px;
+  margin-top: -65px;
+}
+.profile-head h1 { margin-top: 8px; margin-bottom: 0; }
+.meta { color: #6b7280; font-size: 14px; }
+.item { border-top: 1px solid #e5e7eb; padding-top: 10px; margin-top: 10px; }
+.item h3 { margin: 0; font-size: 16px; }
+.sub { color: #6b7280; font-size: 14px; margin: 2px 0; }
+.tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { background: #e6f4f5; color: #0e7c86; padding: 4px 12px; border-radius: 999px; }
+.connections { padding-left: 18px; }
+.connections li { margin: 6px 0; }
+
+.footer { text-align: center; color: #6b7280; font-size: 14px; padding: 24px; }
+
+@media (max-width: 720px) {
+  .profile { grid-template-columns: 1fr; }
+}
